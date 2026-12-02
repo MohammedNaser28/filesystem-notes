@@ -2,7 +2,7 @@
 
 Personal notes and references for *Operating Systems: Three Easy Pieces* (OSTEP).
 
-![OSTEP cover](assets/ostep-cover.png)
+![OSTEP cover](assets/ostep-cover.jpg)
 
 ## Topics
 
